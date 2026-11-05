@@ -81,4 +81,3 @@ Default CHP performance. Efficiency sliders stay inside the band for that techno
 
 If any eligible technology covers plant heat, the app picks the one with the highest net present value among those. A gas turbine under 500 kW and a microturbine on a large or massive plant are not eligible. If none cover the heat demand, it picks the smallest heat deficit among the technologies closest to the best net present value. The note also states the digester regime, and whether residence time (usual band 15–30 days) and organic loading sit in band. Negative annual net savings are called out as a payback that does not close.
 
-These defaults are for screening. They are not a vendor quote.
