@@ -2,7 +2,7 @@
 
 A local browser app for comparing combined heat and power options on a wastewater anaerobic digester. The calculation follows the systems map: feedstock and digester design produce biogas, four CHP technologies convert that biogas, and the plant energy balance produces grid offset, emissions, payback, and net present value.
 
-Asterisks in the app match the adjustable values on the map: digester volume, residence time, digester temperature, and each CHP technology (electric efficiency, thermal efficiency, CAPEX, and OPEX).
+
 
 ## Run
 
